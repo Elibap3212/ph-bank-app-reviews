@@ -18,4 +18,5 @@ That's why the downloaded files are kept here.
 
 ## labels/
 - `to_label.csv`: the 435 reviews picked for hand labeling (45 per app; PSBank only had 30).
-- `labels.csv`: my labels, made with `src/label.py`.
+- `suggested.csv`: first-pass labels suggested by an AI assistant, shown as hints in `src/label.py`.
+- `labels.csv`: my final labels. I reviewed all 435 and changed 9 of the suggestions.
