@@ -153,7 +153,7 @@ def main():
         "just by getting the common categories right.", "",
         "## Per category (test set)", "", "```", report.rstrip(), "```", "",
     ]
-    REPORT.write_text("\n".join(lines), encoding="utf-8")
+    REPORT.write_text("\n".join(lines), encoding="utf-8", newline="\n")
     for name, acc, f1 in rows:
         print(f"  {name:<40} accuracy {acc:.0%}  macro F1 {f1:.2f}")
     print(f"  5-fold cross-validation macro F1: {cv.mean():.2f}")
